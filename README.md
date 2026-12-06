@@ -10,7 +10,7 @@ Data Engineer · Machine Learning Engineer · Data Analyst | Ex-EY · Ex-Shopee
 - 🌍 Based in Kuala Lumpur, Malaysia
 - ✉️ [roy.971024@gmail.com](mailto:roy.971024@gmail.com) · [LinkedIn](https://www.linkedin.com/in/roywong96)
 - 🧠 Focus: **Data Engineering → Analytics Engineering → MLOps / AI Engineering**
-- 🌱 Currently deepening: Spark performance tuning, data quality frameworks, productionising ML on Azure
+- 🌱 Currently deepening: Analytics Engineering + AI Engineering
 ---
  
 ## 🔧 What I do
